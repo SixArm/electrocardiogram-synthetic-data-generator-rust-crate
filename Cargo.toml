@@ -2,6 +2,7 @@
 name = "electrocardiogram-synthetic-data-generator"
 version = "0.1.0"
 edition = "2024"
+rust-version = "1.99"
 authors = ["Joel Parker Henderson <joel@joelparkerhenderson.com>"]
 description = "Electrocardiogram synthetic data generator Rust crate. Work in progress. Do not use in production. AI-generated code. This is port of work by PierreElias/IntroECG. "
 readme = "README.md"
